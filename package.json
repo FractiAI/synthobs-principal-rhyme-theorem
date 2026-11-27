@@ -1,0 +1,15 @@
+{
+  "name": "synthobs-principal-rhyme-theorem",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Principal Rhyme Theorem · ENGINE_SHELF #55",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FractiAI/synthobs-principal-rhyme-theorem.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs"
+  }
+}
